@@ -4,55 +4,55 @@
     "dividend_count": 12,
     "frequency": "MONTHLY",
     "dividend_amount": 0.71,
-    "current_price": 16.01,
-    "yield_pct": 4.43
+    "current_price": 15.98,
+    "yield_pct": 4.44
   },
   {
     "symbol": "XUT",
     "dividend_count": 12,
     "frequency": "MONTHLY",
     "dividend_amount": 1.13,
-    "current_price": 37.89,
-    "yield_pct": 2.98
+    "current_price": 38.71,
+    "yield_pct": 2.92
   },
   {
     "symbol": "XEG",
     "dividend_count": 4,
     "frequency": "QUARTERLY",
     "dividend_amount": 0.67,
-    "current_price": 27.1,
-    "yield_pct": 2.47
+    "current_price": 27.47,
+    "yield_pct": 2.44
   },
   {
     "symbol": "VCN",
     "dividend_count": 4,
     "frequency": "QUARTERLY",
     "dividend_amount": 1.47,
-    "current_price": 69.98,
-    "yield_pct": 2.1
+    "current_price": 70.97,
+    "yield_pct": 2.07
   },
   {
     "symbol": "XFN",
     "dividend_count": 12,
     "frequency": "MONTHLY",
     "dividend_amount": 1.85,
-    "current_price": 90.77,
-    "yield_pct": 2.04
+    "current_price": 91.19,
+    "yield_pct": 2.03
   },
   {
     "symbol": "XMA",
     "dividend_count": 4,
     "frequency": "QUARTERLY",
     "dividend_amount": 0.22,
-    "current_price": 38.79,
-    "yield_pct": 0.57
+    "current_price": 40.49,
+    "yield_pct": 0.54
   },
   {
     "symbol": "XIT",
     "dividend_count": 0,
     "frequency": "NONE",
     "dividend_amount": 0,
-    "current_price": 73.4,
+    "current_price": 75.975,
     "yield_pct": 0
   }
 ]

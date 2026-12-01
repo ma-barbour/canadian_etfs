@@ -590,7 +590,7 @@
   {
     "date": "2021-12-21",
     "symbol": "XFN",
-    "price_indexed": 103.37,
+    "price_indexed": 103.38,
     "ma_50_indexed": 102.88
   },
   {
@@ -1725,7 +1725,7 @@
     "date": "2022-02-01",
     "symbol": "XFN",
     "price_indexed": 110.95,
-    "ma_50_indexed": 105.85
+    "ma_50_indexed": 105.86
   },
   {
     "date": "2022-02-01",
@@ -2985,7 +2985,7 @@
     "date": "2022-03-16",
     "symbol": "XFN",
     "price_indexed": 109.32,
-    "ma_50_indexed": 109.47
+    "ma_50_indexed": 109.48
   },
   {
     "date": "2022-03-16",
@@ -3260,7 +3260,7 @@
   {
     "date": "2022-03-24",
     "symbol": "XRE",
-    "price_indexed": 105.29,
+    "price_indexed": 105.3,
     "ma_50_indexed": 102.87
   },
   {
@@ -5336,7 +5336,7 @@
   {
     "date": "2022-06-06",
     "symbol": "XFN",
-    "price_indexed": 102.5,
+    "price_indexed": 102.51,
     "ma_50_indexed": 103.15
   },
   {
@@ -8384,7 +8384,7 @@
   {
     "date": "2022-09-19",
     "symbol": "XRE",
-    "price_indexed": 86.52,
+    "price_indexed": 86.53,
     "ma_50_indexed": 88.94
   },
   {
@@ -11301,7 +11301,7 @@
     "date": "2022-12-29",
     "symbol": "XFN",
     "price_indexed": 96.08,
-    "ma_50_indexed": 97.02
+    "ma_50_indexed": 97.03
   },
   {
     "date": "2022-12-29",
@@ -11996,7 +11996,7 @@
   {
     "date": "2023-01-23",
     "symbol": "XRE",
-    "price_indexed": 95.6,
+    "price_indexed": 95.61,
     "ma_50_indexed": 89.44
   },
   {
@@ -12038,7 +12038,7 @@
   {
     "date": "2023-01-24",
     "symbol": "XRE",
-    "price_indexed": 95.6,
+    "price_indexed": 95.61,
     "ma_50_indexed": 89.58
   },
   {
@@ -12668,7 +12668,7 @@
   {
     "date": "2023-02-14",
     "symbol": "XRE",
-    "price_indexed": 95.69,
+    "price_indexed": 95.7,
     "ma_50_indexed": 91.76
   },
   {
@@ -13658,7 +13658,7 @@
   {
     "date": "2023-03-21",
     "symbol": "XEG",
-    "price_indexed": 152.92,
+    "price_indexed": 152.93,
     "ma_50_indexed": 161.95
   },
   {
@@ -16094,7 +16094,7 @@
   {
     "date": "2023-06-13",
     "symbol": "XEG",
-    "price_indexed": 153.95,
+    "price_indexed": 153.94,
     "ma_50_indexed": 156.12
   },
   {
@@ -16238,7 +16238,7 @@
   {
     "date": "2023-06-16",
     "symbol": "XRE",
-    "price_indexed": 87.37,
+    "price_indexed": 87.38,
     "ma_50_indexed": 89.83
   },
   {
@@ -17193,7 +17193,7 @@
     "date": "2023-07-20",
     "symbol": "XMA",
     "price_indexed": 111.34,
-    "ma_50_indexed": 109.3
+    "ma_50_indexed": 109.31
   },
   {
     "date": "2023-07-20",
@@ -19485,7 +19485,7 @@
     "date": "2023-10-06",
     "symbol": "VCN",
     "price_indexed": 100.39,
-    "ma_50_indexed": 103.81
+    "ma_50_indexed": 103.82
   },
   {
     "date": "2023-10-10",
@@ -19683,7 +19683,7 @@
     "date": "2023-10-16",
     "symbol": "XRE",
     "price_indexed": 82.02,
-    "ma_50_indexed": 85.42
+    "ma_50_indexed": 85.43
   },
   {
     "date": "2023-10-16",
@@ -19850,7 +19850,7 @@
   {
     "date": "2023-10-20",
     "symbol": "XRE",
-    "price_indexed": 77.27,
+    "price_indexed": 77.28,
     "ma_50_indexed": 84.74
   },
   {
@@ -23714,7 +23714,7 @@
   {
     "date": "2024-03-04",
     "symbol": "XRE",
-    "price_indexed": 87.59,
+    "price_indexed": 87.6,
     "ma_50_indexed": 88.4
   },
   {
@@ -23900,7 +23900,7 @@
   {
     "date": "2024-03-11",
     "symbol": "XFN",
-    "price_indexed": 111.74,
+    "price_indexed": 111.75,
     "ma_50_indexed": 107.97
   },
   {
@@ -24134,7 +24134,7 @@
   {
     "date": "2024-03-18",
     "symbol": "XRE",
-    "price_indexed": 87.59,
+    "price_indexed": 87.6,
     "ma_50_indexed": 88.22
   },
   {
@@ -24783,7 +24783,7 @@
     "date": "2024-04-10",
     "symbol": "XFN",
     "price_indexed": 111.87,
-    "ma_50_indexed": 110.29
+    "ma_50_indexed": 110.3
   },
   {
     "date": "2024-04-10",
@@ -25857,7 +25857,7 @@
     "date": "2024-05-15",
     "symbol": "XRE",
     "price_indexed": 85.53,
-    "ma_50_indexed": 85.56
+    "ma_50_indexed": 85.57
   },
   {
     "date": "2024-05-15",
@@ -26547,7 +26547,7 @@
     "date": "2024-06-10",
     "symbol": "XFN",
     "price_indexed": 113.02,
-    "ma_50_indexed": 112.52
+    "ma_50_indexed": 112.53
   },
   {
     "date": "2024-06-10",
@@ -27303,7 +27303,7 @@
     "date": "2024-07-05",
     "symbol": "XFN",
     "price_indexed": 112.76,
-    "ma_50_indexed": 112.65
+    "ma_50_indexed": 112.66
   },
   {
     "date": "2024-07-05",
@@ -28028,7 +28028,7 @@
   {
     "date": "2024-07-30",
     "symbol": "XMA",
-    "price_indexed": 127.2,
+    "price_indexed": 127.21,
     "ma_50_indexed": 123.07
   },
   {
@@ -28514,7 +28514,7 @@
   {
     "date": "2024-08-15",
     "symbol": "VCN",
-    "price_indexed": 123.23,
+    "price_indexed": 123.24,
     "ma_50_indexed": 118.94
   },
   {
@@ -29036,7 +29036,7 @@
   {
     "date": "2024-09-04",
     "symbol": "XMA",
-    "price_indexed": 122.89,
+    "price_indexed": 122.9,
     "ma_50_indexed": 125.29
   },
   {
@@ -31653,7 +31653,7 @@
     "date": "2024-12-02",
     "symbol": "XRE",
     "price_indexed": 91.79,
-    "ma_50_indexed": 95.09
+    "ma_50_indexed": 95.1
   },
   {
     "date": "2024-12-02",
@@ -33267,7 +33267,7 @@
     "date": "2025-01-29",
     "symbol": "XFN",
     "price_indexed": 142.85,
-    "ma_50_indexed": 140.11
+    "ma_50_indexed": 140.12
   },
   {
     "date": "2025-01-29",
@@ -34131,7 +34131,7 @@
     "date": "2025-02-27",
     "symbol": "XRE",
     "price_indexed": 87.07,
-    "ma_50_indexed": 86.57
+    "ma_50_indexed": 86.58
   },
   {
     "date": "2025-02-27",
@@ -35198,7 +35198,7 @@
   {
     "date": "2025-04-04",
     "symbol": "XFN",
-    "price_indexed": 129.84,
+    "price_indexed": 129.85,
     "ma_50_indexed": 138.88
   },
   {
@@ -36879,7 +36879,7 @@
     "date": "2025-06-03",
     "symbol": "XFN",
     "price_indexed": 148.76,
-    "ma_50_indexed": 139.4
+    "ma_50_indexed": 139.41
   },
   {
     "date": "2025-06-03",
@@ -37173,7 +37173,7 @@
     "date": "2025-06-12",
     "symbol": "XFN",
     "price_indexed": 149.09,
-    "ma_50_indexed": 140.91
+    "ma_50_indexed": 140.92
   },
   {
     "date": "2025-06-12",
@@ -37467,7 +37467,7 @@
     "date": "2025-06-23",
     "symbol": "XFN",
     "price_indexed": 150.2,
-    "ma_50_indexed": 143.43
+    "ma_50_indexed": 143.44
   },
   {
     "date": "2025-06-23",
@@ -40820,7 +40820,7 @@
   {
     "date": "2025-10-16",
     "symbol": "VCN",
-    "price_indexed": 168.43,
+    "price_indexed": 168.44,
     "ma_50_indexed": 160.99
   },
   {
@@ -42224,7 +42224,7 @@
   {
     "date": "2025-12-03",
     "symbol": "XMA",
-    "price_indexed": 241.18,
+    "price_indexed": 241.19,
     "ma_50_indexed": 224.88
   },
   {
@@ -43178,7 +43178,7 @@
   {
     "date": "2026-01-08",
     "symbol": "XFN",
-    "price_indexed": 189.53,
+    "price_indexed": 189.54,
     "ma_50_indexed": 179.93
   },
   {
@@ -43976,7 +43976,7 @@
   {
     "date": "2026-02-04",
     "symbol": "XFN",
-    "price_indexed": 187.49,
+    "price_indexed": 187.5,
     "ma_50_indexed": 185.43
   },
   {
@@ -44703,7 +44703,7 @@
     "date": "2026-03-02",
     "symbol": "XMA",
     "price_indexed": 332.43,
-    "ma_50_indexed": 286.73
+    "ma_50_indexed": 286.74
   },
   {
     "date": "2026-03-02",
@@ -45824,7 +45824,7 @@
   {
     "date": "2026-04-09",
     "symbol": "XFN",
-    "price_indexed": 192.32,
+    "price_indexed": 192.33,
     "ma_50_indexed": 185.76
   },
   {
@@ -46017,7 +46017,7 @@
     "date": "2026-04-15",
     "symbol": "XRE",
     "price_indexed": 102.55,
-    "ma_50_indexed": 98.43
+    "ma_50_indexed": 98.44
   },
   {
     "date": "2026-04-15",
@@ -50247,7 +50247,7 @@
     "date": "2026-09-09",
     "symbol": "XMA",
     "price_indexed": 302.77,
-    "ma_50_indexed": 266.94
+    "ma_50_indexed": 266.95
   },
   {
     "date": "2026-09-09",
@@ -50318,7 +50318,7 @@
   {
     "date": "2026-09-11",
     "symbol": "XFN",
-    "price_indexed": 225.69,
+    "price_indexed": 225.7,
     "ma_50_indexed": 230.41
   },
   {
@@ -50468,7 +50468,7 @@
   {
     "date": "2026-09-16",
     "symbol": "XRE",
-    "price_indexed": 97.44,
+    "price_indexed": 97.45,
     "ma_50_indexed": 104.4
   },
   {
@@ -51039,7 +51039,7 @@
     "date": "2026-10-06",
     "symbol": "XEG",
     "price_indexed": 338.42,
-    "ma_50_indexed": 332.69
+    "ma_50_indexed": 332.68
   },
   {
     "date": "2026-10-06",
@@ -51752,7 +51752,7 @@
   {
     "date": "2026-10-30",
     "symbol": "XEG",
-    "price_indexed": 374.68,
+    "price_indexed": 374.67,
     "ma_50_indexed": 347.33
   },
   {
@@ -52582,5 +52582,89 @@
     "symbol": "VCN",
     "price_indexed": 194.09,
     "ma_50_indexed": 200.6
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "XFN",
+    "price_indexed": 221.86,
+    "ma_50_indexed": 226.82
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "XEG",
+    "price_indexed": 323.32,
+    "ma_50_indexed": 342.84
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "XMA",
+    "price_indexed": 246.1,
+    "ma_50_indexed": 262.87
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "XIT",
+    "price_indexed": 133.21,
+    "ma_50_indexed": 142.17
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "XRE",
+    "price_indexed": 101.96,
+    "ma_50_indexed": 98.89
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "XUT",
+    "price_indexed": 154.4,
+    "ma_50_indexed": 144.41
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "VCN",
+    "price_indexed": 196.5,
+    "ma_50_indexed": 200.5
+  },
+  {
+    "date": "2026-11-30",
+    "symbol": "XFN",
+    "price_indexed": 222.54,
+    "ma_50_indexed": 226.72
+  },
+  {
+    "date": "2026-11-30",
+    "symbol": "XEG",
+    "price_indexed": 326.53,
+    "ma_50_indexed": 342.52
+  },
+  {
+    "date": "2026-11-30",
+    "symbol": "XMA",
+    "price_indexed": 245.61,
+    "ma_50_indexed": 261.88
+  },
+  {
+    "date": "2026-11-30",
+    "symbol": "XIT",
+    "price_indexed": 134.47,
+    "ma_50_indexed": 142.24
+  },
+  {
+    "date": "2026-11-30",
+    "symbol": "XRE",
+    "price_indexed": 101.77,
+    "ma_50_indexed": 98.98
+  },
+  {
+    "date": "2026-11-30",
+    "symbol": "XUT",
+    "price_indexed": 157.7,
+    "ma_50_indexed": 144.79
+  },
+  {
+    "date": "2026-11-30",
+    "symbol": "VCN",
+    "price_indexed": 196.83,
+    "ma_50_indexed": 200.4
   }
 ]
